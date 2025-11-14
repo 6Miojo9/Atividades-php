@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento de compras</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="container">
+        <h3>Pagamento de compras</h3>
+        <form method="get" action="./switch.php">
+            <label for="num">Informe o valor total:</label>
+            <input type="number" id="num" name="num" required><br><br>
+            <fieldset>
+                <legend>Pagamento:</legend>
+                <input type="radio" name="oper" value="1" required> Pagamento à vista (desconto 10%)<br>
+                <input type="radio" name="oper" value="2"> Pagamento em 30 dias (juros 5%)<br>
+                <input type="radio" name="oper" value="3"> Pagamento em 60 dias (juros 10%)<br>
+            </fieldset>
+            <br>
+            <input type="submit" value="Calcular">
+        </form>
+        <br><br>
+        <a href="../index.php"><button type="button">Menu Principal</button></a>
+    </div>
+</body>
+</html>
